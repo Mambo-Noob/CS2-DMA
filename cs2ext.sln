@@ -1,0 +1,38 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "cs2ext", "cs2ext\cs2ext.vcxproj", "{3B5C7D9E-1F2A-4B5C-8D9E-0F1A2B3C4D5E}"
+	ProjectSection(ProjectDependencies) = postProject
+		{f02f56b1-10cd-4654-b744-93abe6e15ff0} = {f02f56b1-10cd-4654-b744-93abe6e15ff0}
+		{2A4B6C8D-0E2F-4A5B-8C9D-0E1F2A3B4C5D} = {2A4B6C8D-0E2F-4A5B-8C9D-0E1F2A3B4C5D}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "DMALibrary", "DMALibrary-Master\DMALibrary\DMALibrary.vcxproj", "{f02f56b1-10cd-4654-b744-93abe6e15ff0}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "makcu_lib", "makcu-cpp-main\makcu_lib.vcxproj", "{2A4B6C8D-0E2F-4A5B-8C9D-0E1F2A3B4C5D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3B5C7D9E-1F2A-4B5C-8D9E-0F1A2B3C4D5E}.Debug|x64.ActiveCfg = Debug|x64
+		{3B5C7D9E-1F2A-4B5C-8D9E-0F1A2B3C4D5E}.Debug|x64.Build.0 = Debug|x64
+		{3B5C7D9E-1F2A-4B5C-8D9E-0F1A2B3C4D5E}.Release|x64.ActiveCfg = Release|x64
+		{3B5C7D9E-1F2A-4B5C-8D9E-0F1A2B3C4D5E}.Release|x64.Build.0 = Release|x64
+		{f02f56b1-10cd-4654-b744-93abe6e15ff0}.Debug|x64.ActiveCfg = Debug|x64
+		{f02f56b1-10cd-4654-b744-93abe6e15ff0}.Debug|x64.Build.0 = Debug|x64
+		{f02f56b1-10cd-4654-b744-93abe6e15ff0}.Release|x64.ActiveCfg = Release|x64
+		{f02f56b1-10cd-4654-b744-93abe6e15ff0}.Release|x64.Build.0 = Release|x64
+		{2A4B6C8D-0E2F-4A5B-8C9D-0E1F2A3B4C5D}.Debug|x64.ActiveCfg = Debug|x64
+		{2A4B6C8D-0E2F-4A5B-8C9D-0E1F2A3B4C5D}.Debug|x64.Build.0 = Debug|x64
+		{2A4B6C8D-0E2F-4A5B-8C9D-0E1F2A3B4C5D}.Release|x64.ActiveCfg = Release|x64
+		{2A4B6C8D-0E2F-4A5B-8C9D-0E1F2A3B4C5D}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

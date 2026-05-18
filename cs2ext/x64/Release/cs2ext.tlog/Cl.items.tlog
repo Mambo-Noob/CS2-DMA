@@ -1,0 +1,7 @@
+C:\Users\faked\Documents\GitHub\CS2-DMA\vendor\imgui\imgui.cpp;C:\Users\faked\Documents\GitHub\CS2-DMA\cs2ext\x64\Release\imgui.obj
+C:\Users\faked\Documents\GitHub\CS2-DMA\vendor\imgui\imgui_draw.cpp;C:\Users\faked\Documents\GitHub\CS2-DMA\cs2ext\x64\Release\imgui_draw.obj
+C:\Users\faked\Documents\GitHub\CS2-DMA\vendor\imgui\imgui_tables.cpp;C:\Users\faked\Documents\GitHub\CS2-DMA\cs2ext\x64\Release\imgui_tables.obj
+C:\Users\faked\Documents\GitHub\CS2-DMA\vendor\imgui\imgui_widgets.cpp;C:\Users\faked\Documents\GitHub\CS2-DMA\cs2ext\x64\Release\imgui_widgets.obj
+C:\Users\faked\Documents\GitHub\CS2-DMA\vendor\imgui\backends\imgui_impl_win32.cpp;C:\Users\faked\Documents\GitHub\CS2-DMA\cs2ext\x64\Release\imgui_impl_win32.obj
+C:\Users\faked\Documents\GitHub\CS2-DMA\vendor\imgui\backends\imgui_impl_dx11.cpp;C:\Users\faked\Documents\GitHub\CS2-DMA\cs2ext\x64\Release\imgui_impl_dx11.obj
+C:\Users\faked\Documents\GitHub\CS2-DMA\cs2ext\main.cpp;C:\Users\faked\Documents\GitHub\CS2-DMA\cs2ext\x64\Release\main.obj
