@@ -1,0 +1,134 @@
+﻿  imgui.cpp
+  imgui_draw.cpp
+  imgui_tables.cpp
+  imgui_widgets.cpp
+  imgui_impl_win32.cpp
+  imgui_impl_dx11.cpp
+  main.cpp
+C:\Users\faked\Documents\GitHub\CS2-DMA\DMALibrary-Master\DMALibrary\libs\leechcore.h(124,11): warning C4200: nonstandard extension used: zero-sized array in struct/union
+  (compiling source file 'main.cpp')
+      C:\Users\faked\Documents\GitHub\CS2-DMA\DMALibrary-Master\DMALibrary\libs\leechcore.h(124,11):
+      This member will be ignored by a defaulted constructor or copy/move assignment operator
+  
+C:\Users\faked\Documents\GitHub\CS2-DMA\DMALibrary-Master\DMALibrary\libs\leechcore.h(491,10): warning C4200: nonstandard extension used: zero-sized array in struct/union
+  (compiling source file 'main.cpp')
+      C:\Users\faked\Documents\GitHub\CS2-DMA\DMALibrary-Master\DMALibrary\libs\leechcore.h(491,10):
+      This member will be ignored by a defaulted constructor or copy/move assignment operator
+  
+C:\Users\faked\Documents\GitHub\CS2-DMA\DMALibrary-Master\DMALibrary\libs\leechcore.h(500,10): warning C4200: nonstandard extension used: zero-sized array in struct/union
+  (compiling source file 'main.cpp')
+      C:\Users\faked\Documents\GitHub\CS2-DMA\DMALibrary-Master\DMALibrary\libs\leechcore.h(500,10):
+      This member will be ignored by a defaulted constructor or copy/move assignment operator
+  
+C:\Users\faked\Documents\GitHub\CS2-DMA\DMALibrary-Master\DMALibrary\libs\vmmdll.h(394,35): warning C4200: nonstandard extension used: zero-sized array in struct/union
+  (compiling source file 'main.cpp')
+      C:\Users\faked\Documents\GitHub\CS2-DMA\DMALibrary-Master\DMALibrary\libs\vmmdll.h(394,35):
+      This member will be ignored by a defaulted constructor or copy/move assignment operator
+  
+C:\Users\faked\Documents\GitHub\CS2-DMA\DMALibrary-Master\DMALibrary\libs\vmmdll.h(1456,25): warning C4200: nonstandard extension used: zero-sized array in struct/union
+  (compiling source file 'main.cpp')
+      C:\Users\faked\Documents\GitHub\CS2-DMA\DMALibrary-Master\DMALibrary\libs\vmmdll.h(1456,25):
+      This member will be ignored by a defaulted constructor or copy/move assignment operator
+  
+C:\Users\faked\Documents\GitHub\CS2-DMA\DMALibrary-Master\DMALibrary\libs\vmmdll.h(1466,25): warning C4200: nonstandard extension used: zero-sized array in struct/union
+  (compiling source file 'main.cpp')
+      C:\Users\faked\Documents\GitHub\CS2-DMA\DMALibrary-Master\DMALibrary\libs\vmmdll.h(1466,25):
+      This member will be ignored by a defaulted constructor or copy/move assignment operator
+  
+C:\Users\faked\Documents\GitHub\CS2-DMA\DMALibrary-Master\DMALibrary\libs\vmmdll.h(1473,27): warning C4200: nonstandard extension used: zero-sized array in struct/union
+  (compiling source file 'main.cpp')
+      C:\Users\faked\Documents\GitHub\CS2-DMA\DMALibrary-Master\DMALibrary\libs\vmmdll.h(1473,27):
+      This member will be ignored by a defaulted constructor or copy/move assignment operator
+  
+C:\Users\faked\Documents\GitHub\CS2-DMA\DMALibrary-Master\DMALibrary\libs\vmmdll.h(1482,28): warning C4200: nonstandard extension used: zero-sized array in struct/union
+  (compiling source file 'main.cpp')
+      C:\Users\faked\Documents\GitHub\CS2-DMA\DMALibrary-Master\DMALibrary\libs\vmmdll.h(1482,28):
+      This member will be ignored by a defaulted constructor or copy/move assignment operator
+  
+C:\Users\faked\Documents\GitHub\CS2-DMA\DMALibrary-Master\DMALibrary\libs\vmmdll.h(1491,36): warning C4200: nonstandard extension used: zero-sized array in struct/union
+  (compiling source file 'main.cpp')
+      C:\Users\faked\Documents\GitHub\CS2-DMA\DMALibrary-Master\DMALibrary\libs\vmmdll.h(1491,36):
+      This member will be ignored by a defaulted constructor or copy/move assignment operator
+  
+C:\Users\faked\Documents\GitHub\CS2-DMA\DMALibrary-Master\DMALibrary\libs\vmmdll.h(1507,25): warning C4200: nonstandard extension used: zero-sized array in struct/union
+  (compiling source file 'main.cpp')
+      C:\Users\faked\Documents\GitHub\CS2-DMA\DMALibrary-Master\DMALibrary\libs\vmmdll.h(1507,25):
+      This member will be ignored by a defaulted constructor or copy/move assignment operator
+  
+C:\Users\faked\Documents\GitHub\CS2-DMA\DMALibrary-Master\DMALibrary\libs\vmmdll.h(1517,25): warning C4200: nonstandard extension used: zero-sized array in struct/union
+  (compiling source file 'main.cpp')
+      C:\Users\faked\Documents\GitHub\CS2-DMA\DMALibrary-Master\DMALibrary\libs\vmmdll.h(1517,25):
+      This member will be ignored by a defaulted constructor or copy/move assignment operator
+  
+C:\Users\faked\Documents\GitHub\CS2-DMA\DMALibrary-Master\DMALibrary\libs\vmmdll.h(1526,26): warning C4200: nonstandard extension used: zero-sized array in struct/union
+  (compiling source file 'main.cpp')
+      C:\Users\faked\Documents\GitHub\CS2-DMA\DMALibrary-Master\DMALibrary\libs\vmmdll.h(1526,26):
+      This member will be ignored by a defaulted constructor or copy/move assignment operator
+  
+C:\Users\faked\Documents\GitHub\CS2-DMA\DMALibrary-Master\DMALibrary\libs\vmmdll.h(1534,31): warning C4200: nonstandard extension used: zero-sized array in struct/union
+  (compiling source file 'main.cpp')
+      C:\Users\faked\Documents\GitHub\CS2-DMA\DMALibrary-Master\DMALibrary\libs\vmmdll.h(1534,31):
+      This member will be ignored by a defaulted constructor or copy/move assignment operator
+  
+C:\Users\faked\Documents\GitHub\CS2-DMA\DMALibrary-Master\DMALibrary\libs\vmmdll.h(1541,28): warning C4200: nonstandard extension used: zero-sized array in struct/union
+  (compiling source file 'main.cpp')
+      C:\Users\faked\Documents\GitHub\CS2-DMA\DMALibrary-Master\DMALibrary\libs\vmmdll.h(1541,28):
+      This member will be ignored by a defaulted constructor or copy/move assignment operator
+  
+C:\Users\faked\Documents\GitHub\CS2-DMA\DMALibrary-Master\DMALibrary\libs\vmmdll.h(1550,28): warning C4200: nonstandard extension used: zero-sized array in struct/union
+  (compiling source file 'main.cpp')
+      C:\Users\faked\Documents\GitHub\CS2-DMA\DMALibrary-Master\DMALibrary\libs\vmmdll.h(1550,28):
+      This member will be ignored by a defaulted constructor or copy/move assignment operator
+  
+C:\Users\faked\Documents\GitHub\CS2-DMA\DMALibrary-Master\DMALibrary\libs\vmmdll.h(1561,26): warning C4200: nonstandard extension used: zero-sized array in struct/union
+  (compiling source file 'main.cpp')
+      C:\Users\faked\Documents\GitHub\CS2-DMA\DMALibrary-Master\DMALibrary\libs\vmmdll.h(1561,26):
+      This member will be ignored by a defaulted constructor or copy/move assignment operator
+  
+C:\Users\faked\Documents\GitHub\CS2-DMA\DMALibrary-Master\DMALibrary\libs\vmmdll.h(1570,25): warning C4200: nonstandard extension used: zero-sized array in struct/union
+  (compiling source file 'main.cpp')
+      C:\Users\faked\Documents\GitHub\CS2-DMA\DMALibrary-Master\DMALibrary\libs\vmmdll.h(1570,25):
+      This member will be ignored by a defaulted constructor or copy/move assignment operator
+  
+C:\Users\faked\Documents\GitHub\CS2-DMA\DMALibrary-Master\DMALibrary\libs\vmmdll.h(1578,29): warning C4200: nonstandard extension used: zero-sized array in struct/union
+  (compiling source file 'main.cpp')
+      C:\Users\faked\Documents\GitHub\CS2-DMA\DMALibrary-Master\DMALibrary\libs\vmmdll.h(1578,29):
+      This member will be ignored by a defaulted constructor or copy/move assignment operator
+  
+C:\Users\faked\Documents\GitHub\CS2-DMA\DMALibrary-Master\DMALibrary\libs\vmmdll.h(1587,26): warning C4200: nonstandard extension used: zero-sized array in struct/union
+  (compiling source file 'main.cpp')
+      C:\Users\faked\Documents\GitHub\CS2-DMA\DMALibrary-Master\DMALibrary\libs\vmmdll.h(1587,26):
+      This member will be ignored by a defaulted constructor or copy/move assignment operator
+  
+C:\Users\faked\Documents\GitHub\CS2-DMA\DMALibrary-Master\DMALibrary\libs\vmmdll.h(1596,24): warning C4200: nonstandard extension used: zero-sized array in struct/union
+  (compiling source file 'main.cpp')
+      C:\Users\faked\Documents\GitHub\CS2-DMA\DMALibrary-Master\DMALibrary\libs\vmmdll.h(1596,24):
+      This member will be ignored by a defaulted constructor or copy/move assignment operator
+  
+C:\Users\faked\Documents\GitHub\CS2-DMA\DMALibrary-Master\DMALibrary\libs\vmmdll.h(1605,29): warning C4200: nonstandard extension used: zero-sized array in struct/union
+  (compiling source file 'main.cpp')
+      C:\Users\faked\Documents\GitHub\CS2-DMA\DMALibrary-Master\DMALibrary\libs\vmmdll.h(1605,29):
+      This member will be ignored by a defaulted constructor or copy/move assignment operator
+  
+C:\Users\faked\Documents\GitHub\CS2-DMA\DMALibrary-Master\DMALibrary\libs\vmmdll.h(2140,25): warning C4200: nonstandard extension used: zero-sized array in struct/union
+  (compiling source file 'main.cpp')
+      C:\Users\faked\Documents\GitHub\CS2-DMA\DMALibrary-Master\DMALibrary\libs\vmmdll.h(2140,25):
+      This member will be ignored by a defaulted constructor or copy/move assignment operator
+  
+C:\Users\faked\Documents\GitHub\CS2-DMA\DMALibrary-Master\DMALibrary\framework.h(3,9): warning C4005: 'WIN32_LEAN_AND_MEAN': macro redefinition
+  (compiling source file 'main.cpp')
+      C:\Users\faked\Documents\GitHub\CS2-DMA\DMALibrary-Master\DMALibrary\framework.h(3,9):
+      'WIN32_LEAN_AND_MEAN' previously declared on the command line
+  
+C:\Users\faked\Documents\GitHub\CS2-DMA\cs2ext\input\input_combined.h(52,56): warning C4834: discarding return value of function with [[nodiscard]] attribute
+  (compiling source file 'main.cpp')
+  
+C:\Users\faked\Documents\GitHub\CS2-DMA\cs2ext\input\input_combined.h(53,43): warning C4834: discarding return value of function with [[nodiscard]] attribute
+  (compiling source file 'main.cpp')
+  
+C:\Users\faked\Documents\GitHub\CS2-DMA\cs2ext\input\input_combined.h(54,41): warning C4834: discarding return value of function with [[nodiscard]] attribute
+  (compiling source file 'main.cpp')
+  
+  Generating code
+  Finished generating code
+  cs2ext.vcxproj -> C:\Users\faked\Documents\GitHub\CS2-DMA\x64\Release\cs2ext.exe
